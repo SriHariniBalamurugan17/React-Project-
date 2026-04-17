@@ -1,0 +1,130 @@
+/* 🌌 UNIQUE BACKGROUND */
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* layered gradient + subtle pattern feel */
+  background: linear-gradient(135deg, #e0eafc, #cfdef3);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ floating light blobs for premium look */
+.container::before,
+.container::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(106, 17, 203, 0.15);
+  filter: blur(80px);
+}
+
+.container::before {
+  top: -50px;
+  left: -50px;
+}
+
+.container::after {
+  bottom: -50px;
+  right: -50px;
+}
+
+/* 💎 FORM CARD (UPGRADED) */
+.form {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  padding: 35px;
+  width: 360px;
+  border-radius: 25px;
+
+  /* layered shadow for depth */
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.1),
+    inset 0 0 10px rgba(255, 255, 255, 0.3);
+
+  text-align: center;
+
+  /* smooth entry animation */
+  animation: fadeIn 0.8s ease;
+}
+
+/* ✨ heading style */
+h1 {
+  margin-bottom: 10px;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.3);
+  color: #333;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+/* ✨ input focus glow */
+input:focus {
+  box-shadow: 0 0 8px rgba(106, 17, 203, 0.4);
+  transform: scale(1.02);
+}
+
+/* placeholder */
+input::placeholder {
+  color: #555;
+}
+
+/* BUTTON */
+button {
+  margin-top: 12px;
+  width: 100%;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: bold;
+  border-radius: 12px;
+  padding: 12px;
+  cursor: pointer;
+  border: none;
+
+  transition: all 0.3s ease;
+}
+
+/* 🔥 hover = glow + lift */
+button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow:
+    0 0 10px rgba(37, 117, 252, 0.6),
+    0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ERROR */
+p {
+  font-size: 14px;
+  color: red;
+  margin: 5px 0;
+}
+
+/* ✨ smooth animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
